@@ -1,6 +1,6 @@
 # Bánh Mì Hiếu Học
 
-Website bán bánh mì cho học sinh, sinh viên: thực đơn, giỏ hàng, mã giảm giá HSSV và form đặt hàng (nhận tại quầy, giao cổng trường hoặc KTX).
+Landing page của Bánh Mì Hiếu Học: giới thiệu mô hình bánh mì cho học sinh, sinh viên, **tuyển thành viên** và **kêu gọi nhà đầu tư** (mỗi phần có form đăng ký riêng).
 
 ## Chạy thử
 
@@ -16,10 +16,10 @@ rồi vào http://localhost:5173
 
 - `index.html` — nội dung trang, icon và hình minh hoạ SVG
 - `styles.css` — giao diện (design tokens ở đầu file)
-- `app.js` — dữ liệu thực đơn, giỏ hàng, mã giảm giá, form đặt hàng
+- `app.js` — thực đơn trưng bày, kiểm tra và gửi form ứng tuyển / đầu tư
+- `assets/` — logo, favicon
 - `design-system/` — design system (màu, font, quy tắc)
 
 ## Ghi chú
 
-- Đơn hàng **chưa được gửi đi đâu** (chưa có backend). Chỗ cần nối nằm ở dòng `TODO` trong `app.js`.
-- Mã giảm giá HSSV: `HIEUHOC` (giảm 10%).
+- Form ứng tuyển và form đầu tư **chưa gửi dữ liệu đi đâu** (chưa có backend). Chỗ cần nối là hàm `submitLead()` trong `app.js`.
